@@ -22,4 +22,4 @@ const requestStatusExtraReducer = bulider => {
     requestDetailExtraReducer(bulider);
   },
 ```
- 
+ ㅁㄴㅇㄹㄴㅇㄹㄴㅇㄹㄴㅇㄹㄴㅇㄹ
